@@ -83,7 +83,5 @@ def main():
         else:
             print("Invalid choice. Please enter a number between 1 and 5.")
 
-
-# Run the program
 if __name__ == "__main__":
     main()
